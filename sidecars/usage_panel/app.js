@@ -667,6 +667,18 @@
 
     renderToolbar(snap);
 
+    if (
+      state.family &&
+      Array.isArray(snap.families) &&
+      snap.families.length > 0 &&
+      !snap.families.some((f) => f.id === state.family)
+    ) {
+      state.family = '';
+      state.etag = '';
+      queueMicrotask(() => poll(true));
+      return;
+    }
+
     const hasActivity = (snap.totals?.records || 0) > 0 || (snap.totals?.processedTokens || 0) > 0;
     $('main-content').classList.toggle('hidden', !hasActivity);
     $('empty-window').classList.toggle('hidden', hasActivity);

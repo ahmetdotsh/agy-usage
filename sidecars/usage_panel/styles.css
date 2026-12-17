@@ -18,6 +18,7 @@
   --u-ring: color-mix(in srgb, var(--u-primary) 70%, transparent);
 
   /* Model family palette */
+  --f-neon: #db2777;
   --f-carbon: #7c3aed;
   --f-argon: #0284c7;
   --f-hydrogen: #059669;
@@ -40,10 +41,18 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --u-bg: var(--background, #181a1d);
+  --u-surface: var(--card, #232529);
+  --u-muted-bg: var(--muted, #26292e);
+  --u-fg: var(--foreground, #eef0f2);
+  --u-fg-2: var(--secondary-foreground, #c7ccd1);
+  --u-fg-muted: var(--muted-foreground, #9098a1);
+  --u-border: var(--border, rgba(255, 255, 255, 0.11));
   --u-hover: color-mix(in srgb, var(--u-fg) 6%, transparent);
   --u-press: color-mix(in srgb, var(--u-fg) 11%, transparent);
   --u-fill: color-mix(in srgb, var(--u-fg) 8%, transparent);
   --u-track: color-mix(in srgb, var(--u-fg) 14%, transparent);
+  --f-neon: #f472b6;
   --f-carbon: #a78bfa;
   --f-argon: #38bdf8;
   --f-hydrogen: #34d399;
@@ -160,6 +169,10 @@ button { cursor: pointer; }
 .scope-select:hover {
   background: var(--u-hover);
   border-color: var(--u-border);
+}
+.scope-select option {
+  background-color: var(--u-surface);
+  color: var(--u-fg);
 }
 .scope-chev {
   position: absolute;

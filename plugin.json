@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "usage",
   "displayName": "Usage",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Track processed tokens, API-equivalent cost, prompt cache savings, and model or session breakdowns across Antigravity.",
   "author": "ahmetdotsh",
   "homepage": "https://github.com/ahmetdotsh/agy-usage",
